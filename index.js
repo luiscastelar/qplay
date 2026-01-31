@@ -1159,7 +1159,19 @@ function gestionarDesconexionJugador(peerId) {
     guardarEstadoJuego();
 }
 
+/** Escapa caracteres html para poderlos mostrar en los cuestionarios */
+function escaparHTML(text){
+    caracteresAEscapar = '&<\/>!=#;-,';
+    escapado = '';
+    for (var i = 0; i < text.length; i++){
+        caracter = text[i];
+        escapado += caracteresAEscapar.includes( caracter ) ? `\\${caracter}` : caracter;
+    }
+    return escapado
+}
+
 function procesarYEmpezar(csvText) {
+    csvText = escaparHTML(csvText);
     const lineas = csvText.split('\n').filter(l => l.trim() !== '');
     const regex = /"([^"]*)"|([^;]+)/g;
     cuestionario = [];
