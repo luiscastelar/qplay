@@ -41,6 +41,10 @@ QPlay es una aplicación web de código abierto para crear y jugar cuestionarios
     * Introduce tu nombre y el código de la partida proporcionado por el presentador.
     * ¡A jugar! Responde a las preguntas antes de que se acabe el tiempo.
 
+## Instalación
+
+Podemos probarlo mediante docker de forma sencilla con sólo realizar un `docker compose up -d` empleando el archivo `compose.yml` facilitado.
+
 ## Autor
 
 Creado por **Juan José de Haro**.
